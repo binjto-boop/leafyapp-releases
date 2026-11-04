@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://leafyapp.uk/images/og-card.png" alt="LeafyApp: look it up without looking away. Option-A saves it instantly." width="900">
+  <img src="https://getleafyapp.com/images/og-card.png" alt="LeafyApp: look it up without looking away. Option-A saves it instantly." width="900">
 </p>
 
 <h3 align="center">Press <kbd>⌥A</kbd> over any word on screen.<br>Read it where you found it. It is already saved.</h3>
@@ -7,9 +7,9 @@
 <p align="center">
   <a href="https://github.com/binjto-boop/leafyapp-releases/releases/latest"><b>Download for macOS</b></a>
   &nbsp;·&nbsp;
-  <a href="https://leafyapp.uk">Website</a>
+  <a href="https://getleafyapp.com">Website</a>
   &nbsp;·&nbsp;
-  <a href="https://leafyapp.uk/help">Help</a>
+  <a href="https://getleafyapp.com/help">Help</a>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/cr3mHVtT5j">Discord</a>
 </p>
@@ -125,7 +125,7 @@ macOS will ask for Screen Recording the first time you scan. That permission is 
 
 Updates arrive in the app. Quit with <kbd>⌘Q</kbd> and reopen to pick one up.
 
-Stuck? Two of the common ones are [a scan coming back empty](https://leafyapp.uk/help/no-text-found) and [Screen Recording going stale after an update](https://leafyapp.uk/help/screen-recording-permission). The rest are on the [help pages](https://leafyapp.uk/help).
+Stuck? Two of the common ones are [a scan coming back empty](https://getleafyapp.com/help/no-text-found) and [Screen Recording going stale after an update](https://getleafyapp.com/help/screen-recording-permission). The rest are on the [help pages](https://getleafyapp.com/help).
 
 </details>
 
@@ -136,7 +136,7 @@ Stuck? Two of the common ones are [a scan coming back empty](https://leafyapp.uk
 
 This repository hosts the released builds and their notes. LeafyApp itself is closed source.
 
-Every version's changes are listed under [Releases](https://github.com/binjto-boop/leafyapp-releases/releases), and there is a readable history on the [updates page](https://leafyapp.uk/update).
+Every version's changes are listed under [Releases](https://github.com/binjto-boop/leafyapp-releases/releases), and there is a readable history on the [updates page](https://getleafyapp.com/update).
 
 Only the current version can be downloaded. Older builds are refused by the update service, so running one is not possible.
 

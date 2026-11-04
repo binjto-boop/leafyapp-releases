@@ -1,6 +1,6 @@
 # LeafyApp
 
-Adds four actions for [LeafyApp](https://leafyapp.uk), a vocabulary app for macOS.
+Adds four actions for [LeafyApp](https://getleafyapp.com), a vocabulary app for macOS.
 
 Select a word anywhere on your Mac and PopClip offers:
 
@@ -23,11 +23,11 @@ which hands the selected text to the Leafy app running on the same machine.
 ## Requirements
 
 Leafy must be installed. Free while in beta, macOS 14 or later. Download it from
-[leafyapp.uk](https://leafyapp.uk).
+[getleafyapp.com](https://getleafyapp.com).
 
 ## Author
 
-Jtobin, <https://leafyapp.uk>
+Jtobin, <https://getleafyapp.com>
 
 ## Changelog
 
